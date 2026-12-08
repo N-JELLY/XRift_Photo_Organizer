@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/XRiftPhotoOrganizer.App/XRiftPhotoOrganizer.App.csproj" />
+    <Project Path="src/XRiftPhotoOrganizer.Core/XRiftPhotoOrganizer.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/XRiftPhotoOrganizer.Tests/XRiftPhotoOrganizer.Tests.csproj" />
+  </Folder>
+</Solution>
